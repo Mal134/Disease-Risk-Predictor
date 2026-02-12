@@ -1,0 +1,485 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Montserrat', sans-serif;
+}
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+
+  /* grid lines */
+  background-image:
+    linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+
+  /* grid size */
+  background-size: 40px 40px;
+}
+
+body {
+  background: #f5f5f0;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 30px;
+  background: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.nav-logos {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-logo-sphurti {
+  height: 50px;
+  width: auto;
+}
+
+.nav-logo-dit {
+  height: 50px;
+  width: auto;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding-top: 75px;
+  overflow: hidden;
+  background: 
+    radial-gradient(ellipse at 20% 50%, rgba(200,200,190,0.3) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 50%, rgba(200,200,190,0.3) 0%, transparent 50%),
+    linear-gradient(180deg, #eeeee8 0%, #f5f5f0 30%, #f0f0ea 100%);
+}
+.hero {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  background-color: #f5f5f5;
+
+  background-image:
+    linear-gradient(rgba(0,0,0,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.05) 1px, transparent 1px);
+
+  background-size: 40px 40px;
+}
+.hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px),
+    linear-gradient(0deg, #fafafa, #f0f0f0);
+
+  background-size: 40px 40px, 40px 40px, cover;
+}
+
+
+/* Circle arcs at top-left area */
+.circle-arcs-top {
+  position: absolute;
+  top: 60px;
+  left: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.circle-arcs-img {
+  width: clamp(250px, 40vw, 550px);
+  height: auto;
+  display: block;
+}
+
+/* Pink triangle ) */
+.deco-triangle {
+  width: clamp(50px, 8vw, 120px);
+  height: auto;
+  pointer-events: none;
+}
+
+/* Yellow bracket */
+.deco-bracket {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.bracket-img {
+  width: clamp(50px, 7vw, 100px);
+  height: auto;
+  display: block;
+}
+
+.bracket-img-sm {
+  width: clamp(35px, 5vw, 70px);
+}
+
+/* Yellow rectangle  */
+.deco-rect {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.rect-img {
+  width: clamp(40px, 6vw, 90px);
+  height: auto;
+  display: block;
+}
+
+.rect-img-sm {
+  width: clamp(30px, 4vw, 60px);
+}
+
+/* Main content */
+.hero-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 75px);
+  padding: 40px 20px;
+  text-align: center;
+  gap: 6px;
+}
+
+/* SPHURTI Logo */
+.sphurti-logo-container {
+  width: clamp(350px, 60vw, 900px);
+  margin-bottom: 0;
+}
+
+.sphurti-logo-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.15));
+}
+
+/* Annual Sports Fest */
+.annual-sports-fest-container {
+  width: clamp(180px, 30vw, 400px);
+  margin-top: 5px;
+}
+
+.annual-sports-fest-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(1px 3px 5px rgba(0,0,0,0.1));
+}
+
+/* Coming Soon  */
+.coming-soon-container {
+  width: clamp(260px, 55vw, 800px);
+  margin-top: 10px;
+}
+
+.coming-soon-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(2px 4px 8px rgba(0,0,0,0.12));
+}
+
+/* Date Image */
+.date-container {
+  width: clamp(180px, 30vw, 420px);
+  margin-top: 5px;
+}
+
+.date-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(1px 2px 4px rgba(0,0,0,0.08));
+}
+
+/* Tagline Image */
+.tagline-container {
+  width: clamp(220px, 40vw, 550px);
+  margin-top: 5px;
+}
+
+.tagline-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Sports player  */
+.player-left {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.player-left .player-img {
+  width: clamp(180px, 22vw, 340px);
+  height: auto;
+  display: block;
+}
+
+.player-right {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.player-right .player-img {
+  width: clamp(180px, 22vw, 340px);
+  height: auto;
+  display: block;
+}
+
+/* ===== TABLET ===== */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .nav-logo-sphurti {
+    height: 38px;
+  }
+
+  .nav-logo-dit {
+    height: 38px;
+  }
+
+    .circle-arcs-img {
+      width: clamp(200px, 55vw, 400px);
+    }
+
+    .hero-content {
+      padding: 30px 15px;
+      gap: 4px;
+    }
+
+    .sphurti-logo-container {
+      width: clamp(260px, 65vw, 500px);
+    }
+
+  .annual-sports-fest-container {
+    width: clamp(140px, 40vw, 280px);
+  }
+
+  .coming-soon-container {
+    width: clamp(200px, 65vw, 500px);
+  }
+
+  .date-container {
+    width: clamp(140px, 35vw, 280px);
+  }
+
+  .tagline-container {
+    width: clamp(180px, 55vw, 380px);
+  }
+
+  .player-left .player-img {
+    width: clamp(120px, 25vw, 200px);
+  }
+
+    .player-right .player-img {
+      width: clamp(120px, 25vw, 200px);
+    }
+
+  .deco-triangle {
+    width: clamp(35px, 6vw, 80px);
+  }
+
+  .bracket-img {
+    width: clamp(35px, 5vw, 70px);
+  }
+
+  .bracket-img-sm {
+    width: clamp(25px, 4vw, 50px);
+  }
+
+  .rect-img {
+    width: clamp(30px, 5vw, 60px);
+  }
+
+  .rect-img-sm {
+    width: clamp(22px, 3.5vw, 45px);
+  }
+}
+
+/* MOBILE  */
+@media (max-width: 480px) {
+  .navbar {
+    padding: 8px 12px;
+  }
+
+  .nav-logo-sphurti {
+    height: 32px;
+  }
+
+  .nav-logo-dit {
+    height: 32px;
+  }
+
+    .circle-arcs-img {
+      width: clamp(160px, 65vw, 300px);
+    }
+
+    .hero-content {
+      padding: 20px 10px;
+      gap: 3px;
+    }
+
+    .sphurti-logo-container {
+      width: clamp(220px, 75vw, 340px);
+    }
+
+  .annual-sports-fest-container {
+    width: clamp(120px, 50vw, 220px);
+  }
+
+  .coming-soon-container {
+    width: clamp(180px, 75vw, 340px);
+  }
+
+  .date-container {
+    width: clamp(120px, 40vw, 220px);
+  }
+
+  .tagline-container {
+    width: clamp(160px, 70vw, 300px);
+  }
+
+  .player-left .player-img {
+    width: clamp(80px, 22vw, 140px);
+  }
+
+    .player-right .player-img {
+      width: clamp(80px, 22vw, 140px);
+    }
+
+  .deco-triangle {
+    width: clamp(25px, 5vw, 55px);
+  }
+
+  .bracket-img {
+    width: clamp(28px, 4vw, 50px);
+  }
+
+  .bracket-img-sm {
+    width: clamp(20px, 3vw, 38px);
+  }
+
+  .rect-img {
+    width: clamp(22px, 4vw, 45px);
+  }
+
+  .rect-img-sm {
+    width: clamp(18px, 3vw, 35px);
+  }
+}
+
+/* Floating animation for shapes */
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(var(--rot, 0deg)); }
+  50% { transform: translateY(-12px) rotate(var(--rot, 0deg)); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+/* =========================================
+   LEFT SHAPE CLUSTER (New Addition)
+   ========================================= */
+
+/* The wrapper locks all shapes into a fixed aspect ratio.
+   It grows with the screen (vw) but never gets too huge or too small. */
+.left-shapes-container {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: clamp(300px, 35vw, 550px); /* Min 300px, Max 550px */
+  aspect-ratio: 0.85; /* LOCKS height relative to width so items don't drift */
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Common style for all shape images inside the container */
+.shape-item {
+  position: absolute;
+  display: block;
+  opacity: 0.9;
+}
+
+/* 1. Large Orange Chevron (Background) */
+.shape-orange-big {
+  width: 100%;       /* Full width of container */
+  bottom: 5%;
+  left: -15%;
+}
+
+/* 2. Green Triangle */
+.shape-green-tri {
+  width: 60%;
+  bottom: 0;
+  left: 0;
+}
+
+/* 3. The Bar Stack 
+   We position them using percentages of the container 
+   so they stay perfectly aligned regardless of screen size. */
+
+.shape-bar-pink {
+  width: 25%;
+  bottom: 58%;
+  left: 20%;
+}
+
+.shape-bar-yellow {
+  width: 25%;
+  bottom: 48%;
+  left: 15%;
+}
+
+.shape-bar-blue {
+  width: 25%;
+  bottom: 38%;
+  left: 23%;
+}
+
+.shape-bar-orange {
+  width: 25%;
+  bottom: 28%;
+  left: 18%;
+}
+
+/* Hides shapes on very small mobile screens if they clutter the view */
+@media (max-width: 480px) {
+  .left-shapes-container {
+    opacity: 0.5;
+    width: 280px;
+    left: -50px; /* Pull it back slightly */
+  }
+}
